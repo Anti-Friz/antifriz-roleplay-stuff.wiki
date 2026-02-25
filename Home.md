@@ -84,15 +84,6 @@ Key topics:
 
 ## Installation
 
-~~### Via Manifest URL~~
-
-~~1. In Foundry VTT → **Add-on Modules** → **Install Module**~~
-~~2. Paste:~~
-~~   ```~~
-~~   https://github.com/Anti-Friz/antifriz-roleplay-stuff/releases/latest/download/module.json~~
-~~   ```~~
-~~3. Click **Install**~~
-
 ### Manual
 
 1. Download from [GitHub Releases](https://github.com/Anti-Friz/antifriz-roleplay-stuff/releases)
