@@ -4,7 +4,7 @@
 
 ### Subsystems
 
-- [🎵 Character Music](Character-Music)
+- [🎵 Character Music](character-music)
 - [🖼️ Portrait Gallery](Portrait-Gallery)
 - [💥 Weapon FX](Weapon-FX-Overview)
 - [🛡️ Defensive FX](Defensive-FX-Overview)
